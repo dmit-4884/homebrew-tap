@@ -5,21 +5,21 @@
 class Natscope < Formula
   desc "Web UI for browsing NATS JetStream with protobuf decoding"
   homepage "https://github.com/dmit-4884/natscope"
-  version "0.13.0"
+  version "0.14.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dmit-4884/natscope/releases/download/v0.13.0/natscope_0.13.0_darwin_amd64.tar.gz"
-      sha256 "4af37cf15b1e51e095576e6e8edf7e0dfbd92cf8fc96b290a5522a6a2dbe5cd5"
+      url "https://github.com/dmit-4884/natscope/releases/download/v0.14.0/natscope_0.14.0_darwin_amd64.tar.gz"
+      sha256 "ac7c421f8fbc9580506c4eaa87c7966fe8309d0f6a016922f8b8dcfdc27cc0e4"
 
       define_method(:install) do
         bin.install "natscope"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dmit-4884/natscope/releases/download/v0.13.0/natscope_0.13.0_darwin_arm64.tar.gz"
-      sha256 "c899ee1810f9274d3ac5d9ef6928e7829a5cd0b06b9fdbe4f267eb2848fc7094"
+      url "https://github.com/dmit-4884/natscope/releases/download/v0.14.0/natscope_0.14.0_darwin_arm64.tar.gz"
+      sha256 "0c7200ec97cfc24ebfd6cf2260dc523fb65efed4b2c8d60769d920c2cf8d5874"
 
       define_method(:install) do
         bin.install "natscope"
@@ -29,15 +29,15 @@ class Natscope < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dmit-4884/natscope/releases/download/v0.13.0/natscope_0.13.0_linux_amd64.tar.gz"
-      sha256 "ba44923beb7a8732e6e44d8cb5d9d4f7cbdb870873b174b299017d940ad82957"
+      url "https://github.com/dmit-4884/natscope/releases/download/v0.14.0/natscope_0.14.0_linux_amd64.tar.gz"
+      sha256 "f8890fa1ace247536a489aa2759d756e0ddcd490cdfc18d4a6d8606db8078c81"
       define_method(:install) do
         bin.install "natscope"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dmit-4884/natscope/releases/download/v0.13.0/natscope_0.13.0_linux_arm64.tar.gz"
-      sha256 "2f7b76070d82b0e5d494343703dacb6aa3428ab4356b56076973e04215ccb7ac"
+      url "https://github.com/dmit-4884/natscope/releases/download/v0.14.0/natscope_0.14.0_linux_arm64.tar.gz"
+      sha256 "0e41f51bd744447f4ac8cb740cc0b11869af99fee4ba19b390aeccbf8608c717"
       define_method(:install) do
         bin.install "natscope"
       end
